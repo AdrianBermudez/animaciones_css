@@ -1,0 +1,16 @@
+# Proyecto de Animaciones CSS
+
+Este proyecto contiene ejemplos básicos de:
+
+- Botones con hover
+- Cards animadas
+- Rotación de imágenes
+- Escalado de elementos
+- Movimiento con translate()
+- Texto animado
+- Loader animado
+
+## Tecnologías utilizadas
+
+- HTML5
+- CSS3

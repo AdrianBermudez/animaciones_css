@@ -1,0 +1,120 @@
+.nav{
+    background-color: cornflowerblue;
+}
+.nav-link{
+    color: white;
+}
+button{
+    background-color: cadetblue;
+    transition: background - color .05s ease;
+}
+button:hover{
+    background-color: red;
+}
+/*Transición de escala*/
+.card {
+  width: 300px;
+  padding: 20px;
+  background-color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+
+  /* Transición suave */
+  transition: all 0.3s ease;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+/*Rotación de una imganen en 360 grados*/
+.rotacion{
+    transition: transform 0.5s ease;
+}
+.rotacion:hover{
+     transform: rotate(360deg);
+}
+/*Transformación de caja a 1.1*/
+.caja {
+  width: 200px;
+  height: 100px;
+  background-color: steelblue;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  transition: transform 0.3s ease;
+}
+
+.caja:hover {
+  transform: scale(1.1);
+}
+/*Transformación de caja1, movimiento de izquierda a derecha*/
+.caja1 {
+  width: 200px;
+  height: 100px;
+  background-color: tomato;
+  color: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  transition: transform 0.3s ease;
+}
+
+.caja1:hover {
+  transform: translate(20px, 10px);
+}
+/*Creación de un elemento para su movilidad*/
+.Elemento {
+  width: 100px;
+  height: 100px;
+  background-color: blue;
+
+  animation: mover 2s infinite alternate;
+}
+
+@keyframes mover {
+  from {
+    transform: translateX(0);
+  }
+
+  to {
+    transform: translateX(300px);
+  }
+}
+/*Animcación de opacidad en un texto*/
+.texto{
+    font-size: 40px;
+    animation: aparecer 2s infinite;
+}
+@keyframes aparecer{
+    0%{
+        opacity: 0;
+    }
+    50%{
+        opacity: 1;
+    }
+    100%{
+        opacity: 0;
+    }
+}
+/*Creación de un loader, animación de rotación infinita*/
+.loader{
+    width: 60px;
+    height: 60px;
+    border: 6px solid #ccc;
+    border-top: 6px solid blue;
+    border-radius: 50%;
+
+    animation: girar 1s linear infinite;
+}
+@keyframes girar{
+    from{
+        transform: rotate(0deg);
+    }
+    to{
+        transform: rotate(360deg);
+    }
+}
+   
